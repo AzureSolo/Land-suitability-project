@@ -27,10 +27,15 @@ Currently, the presence of wetlands and floodplains are the determining factors 
 It is recommended to download the datasets instead of using files listed in the raw_data folder due to file size limitations. 
 
 Necessary Packages/Scripts: 
+
 library(sf)
+
 library(ggplot2) #will be used for mapping
+
 library(dplyr)
+
 library(readr)
+
 
 Data Analysis Steps:
 1. Download all data from NYC Open Data. The mapping files are too large to upload to GitHub.
