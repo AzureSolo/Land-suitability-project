@@ -1,8 +1,8 @@
 # Land-suitability-project
 
-#Description: This project aims to build a land suitability analysis (LSA) tool that allows users to independently weigh planning criteria.
+Description: This project aims to build a land suitability analysis (LSA) tool that allows users to independently weigh planning criteria.
 
-#Research Questions:
+Research Questions:
 
     How can combining environmental, infrastructure, and economic data influence the identification of development potential? 
     Does allowing users to assign weights to planning criteria improve the site planning process?  
@@ -11,9 +11,11 @@
 File Organization: The main folders include: clean_data, figures, raw_data, scripts, reports, and archive
 
 
-Requirements: This project requires R and data from NYC Open Data/NYC MapPLUTO. 
+# Requirements: 
 
-Datasets:
+This project requires R and data from NYC Open Data/NYC MapPLUTO. 
+
+# Datasets:
 
 All datasets used in this project are available from NYC Open Data and MYC MapPLUTO
 
@@ -30,7 +32,7 @@ All datasets used in this project are available from NYC Open Data and MYC MapPL
     NYC Wetlands
             https://data.cityofnewyork.us/dataset/NYC-Wetlands/p48c-iqtu/about_data"
 
-Dataset Application:
+# Dataset Application:
 
 
 The above datasets are being used to determine if land parcels in NYC are suitable for development/redevelopment.
@@ -39,7 +41,7 @@ Currently, the presence of wetlands and floodplains are the determining factors 
 The presence of wetlands or floodplains detracts one point each. If not present, the parcel gains a suitability point for each feature not present. 
 It is recommended to download the datasets instead of using files listed in the raw_data folder due to file size limitations. 
 
-Necessary Packages/Scripts: 
+# Necessary Packages/Scripts: 
 
 library(sf)
 
@@ -50,7 +52,7 @@ library(dplyr)
 library(readr)
 
 
-Data Analysis Steps:
+# Data Analysis Steps:
 1. Download all data from NYC Open Data. The mapping files are too large to upload to GitHub.
 2. Use the data cleaning script to split the primary land use tax lot output csv into individual files.
 3. Use the MN output.
