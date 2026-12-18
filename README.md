@@ -31,8 +31,12 @@ All datasets used in this project are available from NYC Open Data and MYC MapPL
             https://data.cityofnewyork.us/dataset/NYC-Wetlands/p48c-iqtu/about_data"
 
 Dataset Application:
+
+
 The above datasets are being used to determine if land parcels in NYC are suitable for development/redevelopment.
-Currently, the presence of wetlands and floodplains are the determining factors in the Suitability Analysis. The presence of wetlands or floodplains detracts one point each. If not present, the parcel gains a suitability point for each feature not present. 
+Currently, the presence of wetlands and floodplains are the determining factors in the Suitability Analysis. 
+
+The presence of wetlands or floodplains detracts one point each. If not present, the parcel gains a suitability point for each feature not present. 
 It is recommended to download the datasets instead of using files listed in the raw_data folder due to file size limitations. 
 
 Necessary Packages/Scripts: 
