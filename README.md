@@ -14,7 +14,9 @@ File Organization: The main folders include: clean_data, figures, raw_data, scri
 Requirements: This project requires R and data from NYC Open Data/NYC MapPLUTO. 
 
 Datasets:
+
 All datasets used in this project are available from NYC Open Data and MYC MapPLUTO
+
     Primary Land Use Tax Lot Output - Map (MapPLUTO)
         This dataset was too large too upload to GITHUB. Therefore, the dataset was broken down into ~20 individual files to allow upload to GITHUB.
         https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-Map-MapPLUTO-/f888-ni5f/about_data
