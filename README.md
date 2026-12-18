@@ -18,10 +18,13 @@ All datasets used in this project are available from NYC Open Data and MYC MapPL
     Primary Land Use Tax Lot Output - Map (MapPLUTO)
         This dataset was too large too upload to GITHUB. Therefore, the dataset was broken down into ~20 individual files to allow upload to GITHUB.
         https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-Map-MapPLUTO-/f888-ni5f/about_data
+        
     Future Floodplain 2020s (Historical)
             https://data.cityofnewyork.us/Environment/Future-Floodplain-2020s/aqw3-vugz/about_data
+            
     MapPLUTO - Water Included (shp)
             https://www.nyc.gov/content/planning/pages/resources/datasets/mappluto-pluto-change
+            
     NYC Wetlands
             https://data.cityofnewyork.us/dataset/NYC-Wetlands/p48c-iqtu/about_data"
 
